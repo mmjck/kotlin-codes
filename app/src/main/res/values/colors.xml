@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta base -->
+    <color name="black_900">#FF000000</color>  <!-- preto puro -->
+    <color name="black_800">#FF121212</color>  <!-- near-black (AMOLED friendly) -->
+    <color name="black_700">#FF1A1A1A</color>
+    <color name="black_600">#FF202020</color>
+    <color name="gray_500">#FF9E9E9E</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_300">#FFE0E0E0</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Mapeando nomes antigos para a nova paleta -->
+    <color name="purple_200">@color/gray_300</color>
+    <color name="purple_500">@color/black_800</color>
+    <color name="purple_700">@color/black_900</color>
+    <color name="teal_200">@color/gray_500</color>
+    <color name="teal_700">@color/black_700</color>
+    <color name="black">@color/black_900</color>
+</resources>
